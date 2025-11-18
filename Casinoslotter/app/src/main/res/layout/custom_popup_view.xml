@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="@drawable/bg_dialog"
+    android:backgroundTint="#FAFAFA"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:id="@+id/Exist"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="Exit!"
+        android:textStyle="bold"
+        android:textSize="17.2sp"
+        android:textColor="@color/website_color"
+        android:gravity="center_horizontal"
+        android:fontFamily="sans-serif-medium"
+        app:layout_constraintBottom_toTopOf="@id/adLayoutInExit"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+    <FrameLayout
+        android:id="@+id/adLayoutInExit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_dialog"
+        app:layout_constraintWidth_percent="0.92"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/Description"
+        app:layout_constraintTop_toBottomOf="@id/Exist"/>
+
+    <TextView
+        android:id="@+id/Description"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:layout_marginTop="10dp"
+        android:fontFamily="sans-serif"
+        android:gravity="center_horizontal"
+        android:text="Are you sure you want to exit?"
+        android:textColor="#76859c"
+        android:textSize="15.2sp"
+        android:textStyle="normal"
+        app:layout_constraintBottom_toTopOf="@id/Description"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/adLayoutInExit" />
+
+    <TextView
+        android:id="@+id/ExistBtn"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:layout_marginBottom="3dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_dialog"
+        android:backgroundTint="@color/website_color"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:text="Exit"
+        android:textColor="#ffffff"
+        android:textSize="15.8sp"
+        app:layout_constraintTop_toBottomOf="@id/Description"
+        app:layout_constraintBottom_toTopOf="@id/NotNow"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintWidth_percent="0.8" />
+    <TextView
+        android:id="@+id/NotNow"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintHeight_percent="0.2"
+        app:layout_constraintWidth_percent="0.2"
+        android:text="Not Now"
+        android:textSize="14.8sp"
+        android:gravity="center"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/ExistBtn"
+        app:layout_constraintStart_toStartOf="@id/ExistBtn"
+        app:layout_constraintEnd_toEndOf="@id/ExistBtn"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
